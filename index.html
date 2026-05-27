@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Think & Do — Agence de solutions digitales</title>
+<meta name="description" content="Think & Do — l'agence qui pense et qui fait. Web, branding, IA, automatisation, social media. Des solutions digitales taillées pour les indépendants et les PME." />
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+<meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+<meta name="bingbot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+<meta name="author" content="Think & Do" />
+<meta name="theme-color" content="#0a0a0f" />
+<meta name="geo.region" content="BE-WNA" />
+<meta name="geo.placename" content="Namur" />
+<link rel="canonical" href="https://thinkanddo.be/" />
+<link rel="alternate" hreflang="fr-BE" href="https://thinkanddo.be/" />
+<link rel="alternate" hreflang="x-default" href="https://thinkanddo.be/" />
+<link rel="icon" type="image/png" href="assets/images/logo.png" />
+<link rel="shortcut icon" href="assets/images/logo.png" />
+<link rel="apple-touch-icon" href="assets/images/logo.png" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="fr_BE" />
+<meta property="og:site_name" content="Think & Do" />
+<meta property="og:title" content="Think & Do — Agence de solutions digitales" />
+<meta property="og:description" content="Agence digitale pour indépendants et PME : création de site web, branding, IA, automatisation et réseaux sociaux." />
+<meta property="og:url" content="https://thinkanddo.be/" />
+<meta property="og:image" content="https://thinkanddo.be/assets/images/ai-head.jpg" />
+<meta property="og:image:alt" content="Think & Do, agence digitale à Namur" />
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Think & Do — Agence de solutions digitales" />
+<meta name="twitter:description" content="Web, branding, IA et automatisation pour indépendants et PME." />
+<meta name="twitter:image" content="https://thinkanddo.be/assets/images/ai-head.jpg" />
+
+<!-- Schema.org -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://thinkanddo.be/#organization",
+      "name": "Think & Do",
+      "url": "https://thinkanddo.be/",
+      "logo": "https://thinkanddo.be/assets/images/logo.png",
+      "email": "hello@thinkanddo.be"
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://thinkanddo.be/#service",
+      "name": "Think & Do",
+      "url": "https://thinkanddo.be/",
+      "image": "https://thinkanddo.be/assets/images/ai-head.jpg",
+      "description": "Agence de solutions digitales a Namur : developpement web, branding, automatisation, IA et communication reseaux sociaux.",
+      "areaServed": {
+        "@type": "City",
+        "name": "Namur"
+      },
+      "email": "hello@thinkanddo.be",
+      "provider": {
+        "@id": "https://thinkanddo.be/#organization"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://thinkanddo.be/#website",
+      "url": "https://thinkanddo.be/",
+      "name": "Think & Do",
+      "publisher": {
+        "@id": "https://thinkanddo.be/#organization"
+      },
+      "inLanguage": "fr-BE"
+    }
+  ]
+}
+</script>
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..900,0..100,0..1;1,9..144,300..900,0..100,0..1&family=Manrope:wght@200..800&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+
+<!-- Tailwind via CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- GSAP + ScrollTrigger + SplitText fallback -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/Observer.min.js"></script>
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="bg-[var(--bg)] text-[var(--ink)]">
+
+<!-- Loader -->
+<div id="loader">
+  <div class="text-center">
+    <div class="lbl">Think &nbsp;·&nbsp; Do</div>
+    <div class="barwrap"><div class="bar"></div></div>
+  </div>
+</div>
+
+<!-- Grain overlay -->
+<div class="grain"></div>
+
+<!-- ============================ HEADER ============================ -->
+<header class="fixed top-0 left-0 right-0 z-50 nav-blur">
+  <div class="max-w-[1600px] mx-auto px-6 md:px-10 h-[72px] flex items-center justify-between">
+    <a href="#" class="flex items-center gap-3" data-cursor="hover">
+      <img src="assets/images/logo.png" alt="Think & Do" class="h-9 w-9 object-contain" />
+      <div class="leading-none">
+        <div class="font-display text-[18px] font-medium tracking-tight">Think <span class="ital">&</span> Do</div>
+        <div class="font-mono text-[9px] uppercase tracking-[0.3em] text-[var(--ink-dim)] mt-1">Agence digitale</div>
+      </div>
+    </a>
+    <nav class="hidden md:flex items-center gap-10 text-sm">
+      <a href="#manifesto" class="ul" data-cursor="hover">Manifeste</a>
+      <a href="#services" class="ul" data-cursor="hover">Services</a>
+      <a href="#process" class="ul" data-cursor="hover">Méthode</a>
+      <a href="#packs" class="ul" data-cursor="hover">Packs</a>
+      <a href="#contact" class="ul" data-cursor="hover">Contact</a>
+    </nav>
+    <a href="#contact" class="btn-ghost text-sm hidden md:inline-flex" data-cursor="hover">
+      <span class="w-2 h-2 rounded-full bg-[var(--magenta)] glow-magenta"></span>
+      Démarrer un projet
+    </a>
+    <button
+      id="mobile-menu-toggle"
+      class="md:hidden"
+      data-cursor="hover"
+      aria-label="Ouvrir le menu"
+      aria-expanded="false"
+      aria-controls="mobile-menu"
+      type="button"
+    >
+      <span class="burger-line"></span>
+      <span class="burger-line"></span>
+      <span class="burger-line"></span>
+    </button>
+  </div>
+</header>
+<div id="mobile-menu" class="mobile-menu md:hidden" aria-hidden="true">
+  <nav class="mobile-menu-panel">
+    <a href="#manifesto" class="mobile-menu-link">Manifeste</a>
+    <a href="#services" class="mobile-menu-link">Services</a>
+    <a href="#process" class="mobile-menu-link">Méthode</a>
+    <a href="#packs" class="mobile-menu-link">Packs</a>
+    <a href="#contact" class="mobile-menu-link">Contact</a>
+  </nav>
+</div>
+
+<!-- ============================ HERO ============================ -->
+<section id="hero" class="relative h-[100svh] w-full overflow-hidden">
+  <!-- Video -->
+  <div id="hero-video-wrap" class="absolute inset-0">
+    <video id="hero-video" autoplay muted loop playsinline webkit-playsinline preload="auto"
+           class="w-full h-full object-cover"
+           style="filter: brightness(.55) saturate(1.15) contrast(1.05);">
+      <source src="assets/videos/hero.mp4" type="video/mp4">
+    </video>
+    <div class="absolute inset-0 bg-gradient-to-b from-[var(--bg)]/40 via-transparent to-[var(--bg)]"></div>
+  </div>
+
+  <!-- Top label row -->
+  <div class="absolute top-[88px] left-0 right-0 z-10">
+    <div class="max-w-[1600px] mx-auto px-6 md:px-10 flex items-center justify-between">
+      <div class="tag">Namur · Indép. & PME</div>
+      <div class="tag" style="--tw-text-opacity:1"><span class="hidden md:inline">Disponible — projets 2026</span><span class="md:hidden">2026</span></div>
+    </div>
+  </div>
+
+  <!-- Headline -->
+  <div class="absolute inset-0 z-10 flex items-center">
+    <div class="max-w-[1600px] mx-auto w-full px-6 md:px-10 grid grid-cols-12 gap-6 items-end pb-20 md:pb-32">
+      <div class="col-span-12 md:col-span-10 hero-headline">
+        <h1 class="font-display font-light leading-[0.92] tracking-[-0.03em] text-[16vw] md:text-[12vw]">
+          <span class="mask-line"><span class="block">Pensez.</span></span>
+          <span class="mask-line"><span class="block ital">Faites.</span></span>
+        </h1>
+      </div>
+      <div class="col-span-12 md:col-span-3 md:col-start-9 mt-10 md:mt-0">
+        <div class="reveal text-[var(--ink-dim)] text-sm md:text-base leading-relaxed max-w-xs ml-auto">
+          Une agence digitale qui transforme vos idées en outils concrets — web, branding, IA, contenu.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll hint -->
+  <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center gap-3 text-[var(--ink-dim)]">
+    <div class="font-mono text-[10px] uppercase tracking-[0.3em]">Scroll</div>
+    <div class="w-px h-12 bg-gradient-to-b from-[var(--ink-dim)] to-transparent"></div>
+  </div>
+
+  <!-- Side meta -->
+  <div class="absolute left-6 md:left-10 bottom-8 z-10 hidden md:block">
+    <div class="font-mono text-[10px] uppercase tracking-[0.3em] text-[var(--ink-dim)]">
+      <div>① Web · Branding</div>
+      <div class="mt-1">② IA · Automatisation</div>
+      <div class="mt-1">③ Social · Contenu</div>
+    </div>
+  </div>
+  <div class="absolute right-6 md:right-10 bottom-8 z-10 hidden md:block text-right">
+    <div class="font-mono text-[10px] uppercase tracking-[0.3em] text-[var(--ink-dim)]">
+      <div>EST. 2024</div>
+      <div class="mt-1">N° d'études : 042</div>
+      <div class="mt-1">Showreel ↗</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ MARQUEE 1 ============================ -->
+<section class="relative py-8 border-y border-[var(--line)] overflow-hidden bg-[var(--bg)]">
+  <div class="marquee" id="marquee-1">
+    <div class="marquee-track">
+      <div class="marquee-item font-display text-5xl md:text-7xl font-light">Pensez bien <span class="ital">·</span></div>
+      <div class="marquee-item font-display text-5xl md:text-7xl ital">Faites mieux</div>
+      <div class="marquee-item font-display text-5xl md:text-7xl font-light"><span class="text-[var(--magenta)]">✦</span></div>
+      <div class="marquee-item font-display text-5xl md:text-7xl font-light">Pensez bien <span class="ital">·</span></div>
+      <div class="marquee-item font-display text-5xl md:text-7xl ital">Faites mieux</div>
+      <div class="marquee-item font-display text-5xl md:text-7xl font-light"><span class="text-[var(--cyan)]">✦</span></div>
+      <div class="marquee-item font-display text-5xl md:text-7xl font-light">Pensez bien <span class="ital">·</span></div>
+      <div class="marquee-item font-display text-5xl md:text-7xl ital">Faites mieux</div>
+      <div class="marquee-item font-display text-5xl md:text-7xl font-light"><span class="text-[var(--magenta)]">✦</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ MANIFESTO ============================ -->
+<section id="manifesto" class="relative py-32 md:py-48 overflow-hidden">
+  <div class="aurora"></div>
+  <div class="relative max-w-[1600px] mx-auto px-6 md:px-10 grid grid-cols-12 gap-6">
+    <div class="col-span-12 md:col-span-3">
+      <div class="tag mb-6">⟶ Manifeste / 00</div>
+    </div>
+    <div class="col-span-12 md:col-span-8 md:col-start-3">
+      <p class="font-display font-light leading-[1.05] tracking-[-0.02em] text-[7vw] md:text-[3.6vw] reveal-words">
+        Beaucoup d'agences <span class="ital text-[var(--ink-dim)]">parlent</span>.
+        Nous, on <span class="ital text-[var(--magenta)]">livre</span>.
+        Du web qui convertit, des marques qu'on remarque,
+        de l'<span class="ital">IA</span> qui fait gagner du temps.
+        Pas de jargon, pas de fumée — <span class="ital text-[var(--cyan)]">des résultats</span>.
+      </p>
+      <div class="mt-16 flex flex-col md:flex-row gap-10 md:items-end justify-between">
+        <div class="max-w-md text-[var(--ink-dim)] text-sm md:text-base leading-relaxed reveal">
+          On accompagne indépendants, freelances et PME — de la première landing au système digital complet. On pense la stratégie, on dessine la marque, on code, on automatise, on diffuse.
+        </div>
+        <div class="flex items-center gap-4 reveal">
+          <img src="assets/images/logo.png" alt="" class="h-14 w-14 object-contain opacity-90"/>
+          <div>
+            <div class="font-display text-2xl ital">Think & Do</div>
+            <div class="font-mono text-[10px] uppercase tracking-[0.3em] text-[var(--ink-dim)]">Agence de solutions digitales</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ FLOATING IMAGE TEASER ============================ -->
+<section class="relative py-20 overflow-hidden">
+  <div class="max-w-[1600px] mx-auto px-6 md:px-10 grid grid-cols-12 gap-6 items-center">
+    <div class="col-span-12 md:col-span-5 relative">
+      <div class="floaty rounded-3xl overflow-hidden aspect-[4/5] relative reveal">
+        <video class="w-full h-full object-cover" autoplay muted loop playsinline webkit-playsinline preload="auto">
+          <source src="assets/videos/hero1.mp4" type="video/mp4">
+        </video>
+        <div class="absolute inset-0 bg-gradient-to-t from-[var(--bg)]/60 via-transparent to-transparent"></div>
+        <div class="absolute bottom-6 left-6 right-6 flex items-end justify-between">
+          <div class="font-mono text-[10px] uppercase tracking-[0.3em] text-[var(--warm)]">↳ Intelligence augmentée</div>
+          <div class="font-mono text-[10px] text-[var(--warm)]">— 01</div>
+        </div>
+      </div>
+    </div>
+    <div class="col-span-12 md:col-span-6 md:col-start-7 relative">
+      <div class="tag mb-8">⟶ Approche</div>
+      <h2 class="font-display font-light leading-[0.95] text-[10vw] md:text-[5vw] tracking-[-0.02em] mask-headline">
+        On <span class="ital text-[var(--magenta)]">pense</span> avec vous.<br/>
+        On <span class="ital text-[var(--cyan)]">construit</span> pour vous.
+      </h2>
+      <p class="mt-10 max-w-md text-[var(--ink-dim)] leading-relaxed reveal">
+        Chaque mission démarre par une vraie écoute. Puis on dessine, on prototype, on lance — et on mesure. La technologie est un moyen, jamais une fin. Vos clients ne voient pas le code. Ils voient l'expérience.
+      </p>
+      <div class="mt-10 flex items-center gap-5 reveal">
+        <a href="#services" class="btn" data-cursor="hover">
+          <span>Voir les services</span>
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M1 7h12M8 2l5 5-5 5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ SERVICES (5 SCENES) ============================ -->
+<section id="services" class="relative pt-32">
+  <!-- Section header -->
+  <div class="max-w-[1600px] mx-auto px-6 md:px-10 mb-24">
+    <div class="grid grid-cols-12 gap-6 items-end">
+      <div class="col-span-12 md:col-span-4">
+        <div class="tag mb-6">⟶ Services / 01—05</div>
+        <h2 class="font-display font-light leading-[0.95] text-[14vw] md:text-[7.5vw] tracking-[-0.03em]">
+          Ce qu'<span class="ital">on</span><br/>fait <span class="ital text-[var(--magenta)]">vraiment</span>.
+        </h2>
+      </div>
+      <div class="col-span-12 md:col-span-4 md:col-start-9 reveal">
+        <p class="text-[var(--ink-dim)] leading-relaxed">
+          Cinq disciplines, un seul fil rouge : <span class="text-[var(--ink) ital">faire avancer votre entreprise</span>. Composez selon vos besoins ou prenez un pack — c'est vous qui choisissez.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCENE 01 — IA / Automatisation -->
+  <div class="scene relative">
+    <div class="max-w-[1600px] mx-auto px-6 md:px-10 grid grid-cols-12 gap-6 items-center min-h-[100vh] py-20">
+      <div class="col-span-12 md:col-span-5 relative scene-img" data-direction="left">
+        <div class="rounded-3xl overflow-hidden aspect-[4/5] relative">
+          <img src="assets/images/ai-head.jpg" alt="IA & Automatisation" />
+          <div class="absolute inset-0 bg-gradient-to-tr from-[var(--magenta)]/20 to-transparent mix-blend-overlay"></div>
+        </div>
+        <div class="absolute -bottom-6 -right-6 bg-[var(--bg)] border border-[var(--line)] px-5 py-3 rounded-full font-mono text-[10px] uppercase tracking-[0.3em] text-[var(--ink-dim)]">
+          ↳ Outils intelligents
+        </div>
+      </div>
+      <div class="col-span-12 md:col-span-6 md:col-start-7 reveal">
+        <div class="flex items-baseline gap-6 mb-6">
+          <div class="scenenum text-[8vw] md:text-[6vw]">01</div>
+          <div class="tag">Service / Tech</div>
+        </div>
+        <h3 class="font-display text-4xl md:text-6xl font-light leading-[1.02] tracking-[-0.02em] mb-6">
+          Outils digitaux,<br/>IT & <span class="ital text-[var(--magenta)]">automatisation</span>
+        </h3>
+        <p class="text-[var(--ink-dim)] leading-relaxed max-w-md mb-8">
+          Des solutions digitales simples, sécurisées et automatisées. Vos tâches répétitives, prises en charge par la machine — vous, libéré pour ce qui compte.
+        </p>
+        <ul class="text-[var(--ink)] text-sm space-y-2 mb-10">
+          <li class="dot">Outils sur mesure (Notion, Sheets, CRM, Odoo)</li>
+          <li class="dot">Tableaux de bord automatisés</li>
+          <li class="dot">Automatisation IA (factures, relances, rapports)</li>
+          <li class="dot">Sauvegardes & sécurité des données</li>
+          <li class="dot">Scripts & extractions sur mesure</li>
+        </ul>
+        <div class="flex flex-wrap gap-3">
+          <span class="px-3 py-1.5 rounded-full border border-[var(--line)] text-xs font-mono text-[var(--ink-dim)]">+ productivité</span>
+          <span class="px-3 py-1.5 rounded-full border border-[var(--line)] text-xs font-mono text-[var(--ink-dim)]">− manuel</span>
+          <span class="px-3 py-1.5 rounded-full border border-[var(--line)] text-xs font-mono text-[var(--ink-dim)]">flux fluide</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hline mx-10"></div>
+
+  <!-- SCENE 02 — Web -->
+  <div class="scene relative">
+    <div class="max-w-[1600px] mx-auto px-6 md:px-10 grid grid-cols-12 gap-6 items-center min-h-[100vh] py-20">
+      <div class="col-span-12 md:col-span-6 reveal order-2 md:order-1">
+        <div class="flex items-baseline gap-6 mb-6">
+          <div class="scenenum text-[8vw] md:text-[6vw]">02</div>
+          <div class="tag">Service / Build</div>
+        </div>
+        <h3 class="font-display text-4xl md:text-6xl font-light leading-[1.02] tracking-[-0.02em] mb-6">
+          Développement<br/>web & <span class="ital text-[var(--cyan)]">solutions</span> en ligne
+        </h3>
+        <p class="text-[var(--ink-dim)] leading-relaxed max-w-md mb-8">
+          Une présence en ligne efficace, sans prise de tête. Sites qui chargent vite, qui parlent à vos clients, qui convertissent. Pas de templates fades — du sur-mesure intelligent.
+        </p>
+        <ul class="text-[var(--ink)] text-sm space-y-2 mb-10">
+          <li class="dot">Sites vitrines professionnels</li>
+          <li class="dot">Landing pages qui convertissent</li>
+          <li class="dot">Formulaires de devis & prise de RDV</li>
+          <li class="dot">Mini-sites, automatisations, chatbots</li>
+          <li class="dot">Intégration avec vos outils de gestion</li>
+        </ul>
+        <div class="flex flex-wrap gap-3">
+          <span class="px-3 py-1.5 rounded-full border border-[var(--line)] text-xs font-mono text-[var(--ink-dim)]">image pro</span>
+          <span class="px-3 py-1.5 rounded-full border border-[var(--line)] text-xs font-mono text-[var(--ink-dim)]">prospects</span>
+          <span class="px-3 py-1.5 rounded-full border border-[var(--line)] text-xs font-mono text-[var(--ink-dim)]">connecté</span>
+        </div>
+      </div>
+      <div class="col-span-12 md:col-span-5 md:col-start-8 relative scene-img order-1 md:order-2" data-direction="right">
+        <div class="rounded-3xl overflow-hidden aspect-[4/5] relative">
+          <img src="assets/images/phone-bokeh.jpg" alt="Web & solutions en ligne" />
+          <div class="absolute inset-0 bg-gradient-to-bl from-[var(--cyan)]/15 to-transparent mix-blend-overlay"></div>
+        </div>
+        <div class="absolute -top-6 -left-6 bg-[var(--bg)] border border-[var(--line)] px-5 py-3 rounded-full font-mono text-[10px] uppercase tracking-[0.3em] text-[var(--ink-dim)]">
+          ↳ Sites · Landing · Apps
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hline mx-10"></div>
+
+  <!-- SCENE 03 — Communication & Réseaux sociaux -->
+  <div class="scene relative">
+    <div class="max-w-[1600px] mx-auto px-6 md:px-10 grid grid-cols-12 gap-6 items-center min-h-[100vh] py-20">
+      <div class="col-span-12 md:col-span-5 relative scene-img" data-direction="left">
+        <div class="rounded-3xl overflow-hidden aspect-[4/5] relative">
+          <img src="assets/images/social-icons.jpg" alt="Réseaux sociaux" />
+          <div class="absolute inset-0 bg-gradient-to-tr from-[var(--violet)]/20 to-transparent mix-blend-overlay"></div>
+        </div>
+        <div class="absolute -bottom-6 -right-6 bg-[var(--bg)] border border-[var(--line)] px-5 py-3 rounded-full font-mono text-[10px] uppercase tracking-[0.3em] text-[var(--ink-dim)]">
+          ↳ Présence régulière
+        </div>
+      </div>
+      <div class="col-span-12 md:col-span-6 md:col-start-7 reveal">
+        <div class="flex items-baseline gap-6 mb-6">
+          <div class="scenenum text-[8vw] md:text-[6vw]">03</div>
+          <div class="tag">Service / Voice</div>
+        </div>
+        <h3 class="font-display text-4xl md:text-6xl font-light leading-[1.02] tracking-[-0.02em] mb-6">
+          Communication<br/>& <span class="ital text-[var(--violet)]">réseaux sociaux</span>
+        </h3>
+        <p class="text-[var(--ink-dim)] leading-relaxed max-w-md mb-8">
+          Soyez visible — même quand vous êtes occupé. On planifie, on crée, on publie, on répond. Votre voix devient cohérente, vos posts deviennent rituels.
+        </p>
+        <ul class="text-[var(--ink)] text-sm space-y-2 mb-10">
+          <li class="dot">Gestion & planification des publications</li>
+          <li class="dot">Création de contenus & visuels</li>
+          <li class="dot">Calendrier éditorial mensuel</li>
+          <li class="dot">Modération messages & commentaires</li>
+          <li class="dot">Analyse simple des performances</li>
+        </ul>
+        <div class="flex flex-wrap gap-3">
+          <span class="px-3 py-1.5 rounded-full border border-[var(--line)] text-xs font-mono text-[var(--ink-dim)]">régularité</span>
+          <span class="px-3 py-1.5 rounded-full border border-[var(--line)] text-xs font-mono text-[var(--ink-dim)]">cohérence</span>
+          <span class="px-3 py-1.5 rounded-full border border-[var(--line)] text-xs font-mono text-[var(--ink-dim)]">engagement</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hline mx-10"></div>
+
+  <!-- SCENE 04 — Branding -->
+  <div class="scene relative">
+    <div class="max-w-[1600px] mx-auto px-6 md:px-10 grid grid-cols-12 gap-6 items-center min-h-[100vh] py-20">
+      <div class="col-span-12 md:col-span-6 reveal order-2 md:order-1">
+        <div class="flex items-baseline gap-6 mb-6">
+          <div class="scenenum text-[8vw] md:text-[6vw]">04</div>
+          <div class="tag">Service / Identity</div>
+        </div>
+        <h3 class="font-display text-4xl md:text-6xl font-light leading-[1.02] tracking-[-0.02em] mb-6">
+          Création<br/>graphique & <span class="ital text-[var(--magenta)]">branding</span>
+        </h3>
+        <p class="text-[var(--ink-dim)] leading-relaxed max-w-md mb-8">
+          Une image professionnelle et cohérente. Un logo qui dit qui vous êtes, des visuels qui prolongent l'idée, une charte qui tient sur tous les supports — du papier au pixel.
+        </p>
+        <ul class="text-[var(--ink)] text-sm space-y-2 mb-10">
+          <li class="dot">Logos & identité visuelle</li>
+          <li class="dot">Visuels réseaux sociaux</li>
+          <li class="dot">Cartes de visite & templates</li>
+          <li class="dot">Flyers, affiches & supports print</li>
+          <li class="dot">Chartes graphiques, slogans & accroches</li>
+        </ul>
+        <div class="flex flex-wrap gap-3">
+          <span class="px-3 py-1.5 rounded-full border border-[var(--line)] text-xs font-mono text-[var(--ink-dim)]">unique</span>
+          <span class="px-3 py-1.5 rounded-full border border-[var(--line)] text-xs font-mono text-[var(--ink-dim)]">mémorable</span>
+          <span class="px-3 py-1.5 rounded-full border border-[var(--line)] text-xs font-mono text-[var(--ink-dim)]">cohérent</span>
+        </div>
+      </div>
+      <div class="col-span-12 md:col-span-5 md:col-start-8 relative scene-img order-1 md:order-2" data-direction="right">
+        <div class="rounded-3xl overflow-hidden aspect-[4/5] relative">
+          <img src="assets/images/dark-art.jpg" alt="Branding" />
+          <div class="absolute inset-0 bg-gradient-to-bl from-[var(--magenta)]/15 to-transparent mix-blend-overlay"></div>
+        </div>
+        <div class="absolute -top-6 -left-6 bg-[var(--bg)] border border-[var(--line)] px-5 py-3 rounded-full font-mono text-[10px] uppercase tracking-[0.3em] text-[var(--ink-dim)]">
+          ↳ Logo · Charte · Print
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hline mx-10"></div>
+
+  <!-- SCENE 05 — Conseil & pilotage -->
+  <div class="scene relative">
+    <div class="max-w-[1600px] mx-auto px-6 md:px-10 grid grid-cols-12 gap-6 items-center min-h-[100vh] py-20">
+      <div class="col-span-12 md:col-span-5 relative scene-img" data-direction="left">
+        <div class="rounded-3xl overflow-hidden aspect-[4/5] relative">
+          <img src="assets/images/hand-3d.jpg" alt="Conseil & pilotage" />
+          <div class="absolute inset-0 bg-gradient-to-tr from-[var(--cyan)]/20 to-transparent mix-blend-overlay"></div>
+        </div>
+        <div class="absolute -bottom-6 -right-6 bg-[var(--bg)] border border-[var(--line)] px-5 py-3 rounded-full font-mono text-[10px] uppercase tracking-[0.3em] text-[var(--ink-dim)]">
+          ↳ Vue d'ensemble
+        </div>
+      </div>
+      <div class="col-span-12 md:col-span-6 md:col-start-7 reveal">
+        <div class="flex items-baseline gap-6 mb-6">
+          <div class="scenenum text-[8vw] md:text-[6vw]">05</div>
+          <div class="tag">Service / Strategy</div>
+        </div>
+        <h3 class="font-display text-4xl md:text-6xl font-light leading-[1.02] tracking-[-0.02em] mb-6">
+          Conseil, suivi<br/>& <span class="ital text-[var(--cyan)]">pilotage</span>
+        </h3>
+        <p class="text-[var(--ink-dim)] leading-relaxed max-w-md mb-8">
+          Des décisions basées sur des données claires. On installe les indicateurs qui comptent, on lit les chiffres avec vous, on optimise. Pas de dashboard pour le plaisir — du pilotage utile.
+        </p>
+        <ul class="text-[var(--ink)] text-sm space-y-2 mb-10">
+          <li class="dot">Tableaux de bord de suivi</li>
+          <li class="dot">Analyse de rentabilité digitale</li>
+          <li class="dot">Organisation des processus</li>
+          <li class="dot">Recommandations d'optimisation</li>
+          <li class="dot">Alertes & indicateurs clés</li>
+        </ul>
+        <div class="flex flex-wrap gap-3">
+          <span class="px-3 py-1.5 rounded-full border border-[var(--line)] text-xs font-mono text-[var(--ink-dim)]">vision</span>
+          <span class="px-3 py-1.5 rounded-full border border-[var(--line)] text-xs font-mono text-[var(--ink-dim)]">structure</span>
+          <span class="px-3 py-1.5 rounded-full border border-[var(--line)] text-xs font-mono text-[var(--ink-dim)]">décisions</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ MARQUEE 2 ============================ -->
+<section class="relative py-8 border-y border-[var(--line)] overflow-hidden bg-[var(--bg)] mt-20">
+  <div class="marquee" id="marquee-2">
+    <div class="marquee-track">
+      <div class="marquee-item font-display text-4xl md:text-6xl ital text-[var(--magenta)]">Web</div>
+      <div class="marquee-item font-display text-4xl md:text-6xl">— Branding</div>
+      <div class="marquee-item font-display text-4xl md:text-6xl ital text-[var(--cyan)]">— IA</div>
+      <div class="marquee-item font-display text-4xl md:text-6xl">— Social</div>
+      <div class="marquee-item font-display text-4xl md:text-6xl ital text-[var(--violet)]">— Stratégie</div>
+      <div class="marquee-item font-display text-4xl md:text-6xl">— Automatisation</div>
+      <div class="marquee-item font-display text-4xl md:text-6xl ital text-[var(--magenta)]">— Web</div>
+      <div class="marquee-item font-display text-4xl md:text-6xl">— Branding</div>
+      <div class="marquee-item font-display text-4xl md:text-6xl ital text-[var(--cyan)]">— IA</div>
+      <div class="marquee-item font-display text-4xl md:text-6xl">— Social</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ PROCESS ============================ -->
+<section id="process" class="relative py-32 md:py-44 overflow-hidden">
+  <div class="max-w-[1600px] mx-auto px-6 md:px-10 grid grid-cols-12 gap-6">
+    <div class="col-span-12 md:col-span-5">
+      <div class="tag mb-8">⟶ Méthode</div>
+      <h2 class="font-display font-light leading-[0.95] text-[12vw] md:text-[6vw] tracking-[-0.03em]">
+        4 étapes,<br/>0 <span class="ital text-[var(--magenta)]">brouillard</span>.
+      </h2>
+      <p class="mt-10 text-[var(--ink-dim)] max-w-sm leading-relaxed reveal">
+        Notre process tient sur une page. Vous savez toujours où on en est, ce qui se passe, et ce qui arrive. Promis.
+      </p>
+    </div>
+    <div class="col-span-12 md:col-span-6 md:col-start-7 mt-16 md:mt-0">
+      <div class="space-y-12">
+        <div class="step reveal" data-num="01">
+          <div class="font-display text-2xl md:text-3xl mb-2">Écoute & cadrage</div>
+          <p class="text-[var(--ink-dim)] leading-relaxed text-sm md:text-base">
+            On commence par comprendre — votre activité, vos clients, ce qui marche, ce qui bloque. Un brief court, dense, sans détours.
+          </p>
+        </div>
+        <div class="step reveal" data-num="02">
+          <div class="font-display text-2xl md:text-3xl mb-2">Stratégie & maquette</div>
+          <p class="text-[var(--ink-dim)] leading-relaxed text-sm md:text-base">
+            On dessine le plan : ce qu'on fait, dans quel ordre, avec quels résultats attendus. Maquettes, prototypes, validation.
+          </p>
+        </div>
+        <div class="step reveal" data-num="03">
+          <div class="font-display text-2xl md:text-3xl mb-2">Production & lancement</div>
+          <p class="text-[var(--ink-dim)] leading-relaxed text-sm md:text-base">
+            On code, on crée, on automatise, on publie. Vous suivez l'avancée en temps réel — pas de boîte noire.
+          </p>
+        </div>
+        <div class="step reveal" data-num="04">
+          <div class="font-display text-2xl md:text-3xl mb-2">Mesure & optimisation</div>
+          <p class="text-[var(--ink-dim)] leading-relaxed text-sm md:text-base">
+            Une fois en ligne, on regarde les chiffres ensemble. Ce qui fonctionne, on l'amplifie. Ce qui patine, on l'ajuste.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ PACKS ============================ -->
+<section id="packs" class="relative py-32 md:py-44 overflow-hidden">
+  <div class="absolute inset-0 pointer-events-none opacity-30">
+    <div class="absolute top-0 left-1/4 w-[500px] h-[500px] rounded-full bg-[var(--magenta)] blur-[120px] opacity-20"></div>
+    <div class="absolute bottom-0 right-1/4 w-[500px] h-[500px] rounded-full bg-[var(--cyan)] blur-[120px] opacity-20"></div>
+  </div>
+  <div class="relative max-w-[1600px] mx-auto px-6 md:px-10">
+    <div class="grid grid-cols-12 gap-6 mb-20 items-end">
+      <div class="col-span-12 md:col-span-7">
+        <div class="tag mb-6">⟶ Packs / Offres</div>
+        <h2 class="font-display font-light leading-[0.95] text-[14vw] md:text-[7vw] tracking-[-0.03em]">
+          Trois <span class="ital">formules</span>,<br/>une <span class="ital text-[var(--magenta)]">obsession</span>.
+        </h2>
+      </div>
+      <div class="col-span-12 md:col-span-4 md:col-start-9 reveal">
+        <p class="text-[var(--ink-dim)] leading-relaxed">
+          Chaque pack est un point de départ. On ajuste, on enlève, on ajoute — selon votre rythme et vos vrais besoins.
+        </p>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <!-- Pack Solo -->
+      <div class="pack reveal" data-cursor="hover">
+        <div class="flex items-baseline justify-between mb-8">
+          <div class="font-mono text-[10px] uppercase tracking-[0.3em] text-[var(--ink-dim)]">Pack 01</div>
+          <div class="font-mono text-[10px] uppercase tracking-[0.3em] text-[var(--ink-dim)]">Démarrage</div>
+        </div>
+        <div class="font-display text-5xl md:text-6xl font-light mb-2">Solo</div>
+        <div class="flex items-baseline gap-2 mb-8">
+          <span class="font-display text-3xl ital">250</span>
+          <span class="text-[var(--ink-dim)] text-sm">€ / mois</span>
+        </div>
+        <p class="text-[var(--ink-dim)] text-sm leading-relaxed mb-10">
+          Pour démarrer une présence digitale propre, sans se ruiner. La base solide.
+        </p>
+        <ul class="text-sm space-y-3 mb-10">
+          <li class="dot">Identité visuelle de base</li>
+          <li class="dot">Présence réseaux sociaux planifiée</li>
+          <li class="dot">Landing page simple</li>
+          <li class="dot">Support email mensuel</li>
+        </ul>
+        <a href="#contact" class="btn-ghost w-full justify-center" data-cursor="hover">
+          <span>Choisir Solo</span>
+        </a>
+      </div>
+
+      <!-- Pack Business (featured) -->
+      <div class="pack featured reveal" data-cursor="hover">
+        <div class="flex items-baseline justify-between mb-8">
+          <div class="font-mono text-[10px] uppercase tracking-[0.3em] text-[var(--magenta)]">Pack 02 · Populaire</div>
+          <div class="font-mono text-[10px] uppercase tracking-[0.3em] text-[var(--ink-dim)]">Croissance</div>
+        </div>
+        <div class="font-display text-5xl md:text-6xl font-light mb-2">Business</div>
+        <div class="flex items-baseline gap-2 mb-8">
+          <span class="font-display text-3xl ital text-[var(--magenta)]">450</span>
+          <span class="text-[var(--ink-dim)] text-sm">€ / mois</span>
+        </div>
+        <p class="text-[var(--ink-dim)] text-sm leading-relaxed mb-10">
+          Pour celles et ceux qui veulent pousser. Stratégie, contenu, présence renforcée.
+        </p>
+        <ul class="text-sm space-y-3 mb-10">
+          <li class="dot">Tout le pack Solo</li>
+          <li class="dot">Site web complet ou refonte</li>
+          <li class="dot">Calendrier éditorial mensuel</li>
+          <li class="dot">Support réseaux sociaux étendu</li>
+          <li class="dot">Tableau de bord de suivi</li>
+        </ul>
+        <a href="#contact" class="btn w-full justify-center" data-cursor="hover">
+          <span>Choisir Business</span>
+        </a>
+      </div>
+
+      <!-- Pack Full -->
+      <div class="pack reveal" data-cursor="hover">
+        <div class="flex items-baseline justify-between mb-8">
+          <div class="font-mono text-[10px] uppercase tracking-[0.3em] text-[var(--ink-dim)]">Pack 03</div>
+          <div class="font-mono text-[10px] uppercase tracking-[0.3em] text-[var(--ink-dim)]">Échelle</div>
+        </div>
+        <div class="font-display text-5xl md:text-6xl font-light mb-2">Full</div>
+        <div class="flex items-baseline gap-2 mb-8">
+          <span class="font-display text-3xl ital">750</span>
+          <span class="text-[var(--ink-dim)] text-sm">€ / mois</span>
+        </div>
+        <p class="text-[var(--ink-dim)] text-sm leading-relaxed mb-10">
+          L'arsenal complet. Web sur mesure, automatisation IA, branding, support prioritaire.
+        </p>
+        <ul class="text-sm space-y-3 mb-10">
+          <li class="dot">Tout le pack Business</li>
+          <li class="dot">Site web sur mesure ou app</li>
+          <li class="dot">Automatisation IA avancée</li>
+          <li class="dot">Branding complet & déclinaisons</li>
+          <li class="dot">Support prioritaire & formation</li>
+        </ul>
+        <a href="#contact" class="btn-ghost w-full justify-center" data-cursor="hover">
+          <span>Choisir Full</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="mt-16 text-center reveal">
+      <p class="text-[var(--ink-dim)] text-sm">
+        Besoin sur mesure ? <a href="#contact" class="text-[var(--ink)] ul" data-cursor="hover">Parlons-en directement</a> — on construit aussi des packs à la demande.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ CTA / CONTACT ============================ -->
+<section id="contact" class="relative py-32 md:py-48 overflow-hidden">
+  <div class="absolute inset-0 pointer-events-none">
+    <img src="assets/images/purple-blob.jpg" alt="" class="absolute -right-20 top-10 w-[500px] opacity-50 floaty" style="mix-blend-mode: screen;" />
+  </div>
+  <div class="relative max-w-[1600px] mx-auto px-6 md:px-10 grid grid-cols-12 gap-6">
+    <div class="col-span-12 md:col-span-8">
+      <div class="tag mb-8">⟶ Démarrer</div>
+      <h2 class="font-display font-light leading-[0.92] text-[18vw] md:text-[11vw] tracking-[-0.03em]">
+        On <span class="ital text-[var(--magenta)]">commence</span><br/>quand ?
+      </h2>
+      <p class="mt-12 text-[var(--ink-dim)] text-base md:text-lg max-w-md leading-relaxed reveal">
+        Un appel de 20 minutes pour comprendre votre projet, sans engagement. On vous dit franchement si on peut aider — et comment.
+      </p>
+      <div class="mt-12 flex flex-wrap items-center gap-4 reveal">
+        <a href="mailto:hello@thinkanddo.be" class="btn" data-cursor="hover">
+          <span>hello@thinkanddo.be</span>
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M1 7h12M8 2l5 5-5 5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+        </a>
+        <a href="#" class="btn-ghost" data-cursor="hover">
+          <span>Réserver un appel</span>
+        </a>
+      </div>
+    </div>
+    <div class="col-span-12 md:col-span-3 md:col-start-10 mt-16 md:mt-0 flex flex-col justify-end">
+      <div class="rounded-3xl overflow-hidden aspect-[3/4] relative reveal">
+        <img src="assets/images/hand-3d.jpg" alt="" class="w-full h-full object-cover" />
+        <div class="absolute inset-0 bg-gradient-to-t from-[var(--bg)]/70 via-transparent to-transparent"></div>
+        <div class="absolute bottom-6 left-6 right-6">
+          <div class="font-mono text-[10px] uppercase tracking-[0.3em] text-[var(--warm)]">↳ Parlons-en</div>
+          <div class="font-display text-2xl ital text-[var(--warm)] mt-2">Disponible</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ FOOTER ============================ -->
+<footer class="relative border-t border-[var(--line)] pt-20 pb-10">
+  <div class="max-w-[1600px] mx-auto px-6 md:px-10">
+    <div class="grid grid-cols-12 gap-6 pb-16">
+      <div class="col-span-12 md:col-span-5">
+        <div class="flex items-center gap-3 mb-6">
+          <img src="assets/images/logo.png" alt="" class="h-12 w-12 object-contain" />
+          <div>
+            <div class="font-display text-2xl ital">Think & Do</div>
+            <div class="font-mono text-[10px] uppercase tracking-[0.3em] text-[var(--ink-dim)] mt-1">Agence de solutions digitales</div>
+          </div>
+        </div>
+        <p class="text-[var(--ink-dim)] text-sm max-w-sm leading-relaxed">
+          On pense les bonnes idées. On les fait avancer. Web, branding, IA, contenu — pour les indépendants et PME ambitieux.
+        </p>
+      </div>
+      <div class="col-span-6 md:col-span-2 md:col-start-7">
+        <div class="font-mono text-[10px] uppercase tracking-[0.3em] text-[var(--ink-dim)] mb-5">Naviguer</div>
+        <ul class="space-y-3 text-sm">
+          <li><a href="#manifesto" class="ul" data-cursor="hover">Manifeste</a></li>
+          <li><a href="#services" class="ul" data-cursor="hover">Services</a></li>
+          <li><a href="#process" class="ul" data-cursor="hover">Méthode</a></li>
+          <li><a href="#packs" class="ul" data-cursor="hover">Packs</a></li>
+        </ul>
+      </div>
+      <div class="col-span-6 md:col-span-2">
+        <div class="font-mono text-[10px] uppercase tracking-[0.3em] text-[var(--ink-dim)] mb-5">Contact</div>
+        <ul class="space-y-3 text-sm">
+          <li><a href="mailto:hello@thinkanddo.be" class="ul" data-cursor="hover">hello@thinkanddo.be</a></li>
+          <li><a href="#" class="ul" data-cursor="hover">+32 X XX XX XX XX</a></li>
+          <li><a href="#" class="ul" data-cursor="hover">Namur, BE</a></li>
+        </ul>
+      </div>
+      <div class="col-span-12 md:col-span-2 md:col-start-11">
+        <div class="font-mono text-[10px] uppercase tracking-[0.3em] text-[var(--ink-dim)] mb-5">Suivre</div>
+        <ul class="space-y-3 text-sm">
+          <li><a href="#" class="ul" data-cursor="hover">Instagram ↗</a></li>
+          <li><a href="#" class="ul" data-cursor="hover">LinkedIn ↗</a></li>
+          <li><a href="#" class="ul" data-cursor="hover">Behance ↗</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="hline mb-10"></div>
+
+    <!-- Giant footer wordmark -->
+    <div class="overflow-hidden mb-10">
+      <div class="font-display font-light leading-[0.85] text-[28vw] md:text-[18vw] tracking-[-0.04em] text-center">
+        <span class="ital">Think</span> <span class="text-[var(--ink-dim)]">&</span> <span>Do</span>
+      </div>
+    </div>
+
+    <div class="flex flex-col md:flex-row items-center justify-between gap-4 font-mono text-[10px] uppercase tracking-[0.3em] text-[var(--ink-dim)]">
+      <div>© 2026 Think & Do — Tous droits réservés</div>
+      <div class="flex gap-6">
+        <a href="#" class="ul" data-cursor="hover">Mentions légales</a>
+        <a href="#" class="ul" data-cursor="hover">Confidentialité</a>
+      </div>
+      <div>↑ Retour en haut</div>
+    </div>
+  </div>
+</footer>
+
+<!-- ============================ SCRIPTS ============================ -->
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>
